@@ -1,135 +1,135 @@
 ﻿Биржа;Монета (API);Тикер;Название;Категория;Страна;Цена;Объём 24ч, $
-xyz;xyz:ANT;ANT;ANT;Акция;China;127.01;104658746.8357
-xyz;xyz:CAMBRICON;CAMBRICON;CAMBRICON;Акция;China;151.41;1131.2755
-xyz;xyz:MINIMAX;MINIMAX;MINIMAX;Акция;China;20.977;5044030.135900001
-xyz;xyz:SHEIN;SHEIN;SHEIN;Акция;China;4.1001;15666.08771
-para;para:UNITREE;UNITREE;UNITREE;Акция;China;104.09;9193.4176
-xyz;xyz:UNITREE;UNITREE;UNITREE;Акция;China;104.11;1856451.4841999998
-xyz;xyz:ZHIPU;ZHIPU;ZHIPU;Акция;China;46.201;1601058.4816899998
-xyz;xyz:NIFTY;NIFTY;NIFTY;ETF;India;25586.0;40186.872
-xyz;xyz:JIO;JIO;JIO;Акция;India;15.028;159214.3782
+xyz;xyz:ANT;ANT;ANT;Акция;China;126.55;92686416.80170001
+xyz;xyz:CAMBRICON;CAMBRICON;CAMBRICON;Акция;China;156.01;1324.5767
+xyz;xyz:MINIMAX;MINIMAX;MINIMAX;Акция;China;22.638;7236849.078940002
+xyz;xyz:SHEIN;SHEIN;SHEIN;Акция;China;4.1222;18793.06755
+para;para:UNITREE;UNITREE;UNITREE;Акция;China;107.1049;71680.916
+xyz;xyz:UNITREE;UNITREE;UNITREE;Акция;China;106.99;3778354.3193999995
+xyz;xyz:ZHIPU;ZHIPU;ZHIPU;Акция;China;47.563;2954769.783926
+xyz;xyz:NIFTY;NIFTY;NIFTY;ETF;India;25622.0;38383.8361
+xyz;xyz:JIO;JIO;JIO;Акция;India;15.014;159192.276
 xyz;xyz:RELIANCE;RELIANCE;RELIANCE;Акция;India;14.408;3162.0307
-xyz;xyz:KIOXIA;KIOXIA;KIOXIA;Акция;Japan;63.659;8797302.551069
-xyz;xyz:SOFTBANK;SOFTBANK;SOFTBANK;Акция;Japan;19.216;269008.638204
-xyz;xyz:HYUNDAI;HYUNDAI;HYUNDAI;Акция;South Korea;202.44;791248.0256100001
-xyz;xyz:GIGADEV;GIGADEV;GIGADEV;Акция;US;33.443;437425.53547
-xyz;xyz:HO;HO;HO;Акция;US;3.4721;7505.6976
-xyz;xyz:PURRDAT;PURRDAT;PURRDAT;Акция;US;7.397;1069191.1478999997
-xyz;xyz:IREN;IREN;IREN Limited;Акция;Австралия;14.345;1132929.0022000002
-xyz;xyz:BRENTOIL;BRENTOIL;Нефть Brent;Товар;Без страны (товар);92.001;25208463.67285
-xyz;xyz:CL;CL;Нефть WTI;Товар;Без страны (товар);83.585;23122486.747023992
-xyz;xyz:COPPER;COPPER;Медь;Товар;Без страны (товар);5.6342;1898445.801686
-xyz;xyz:GOLD;GOLD;Золото;Товар;Без страны (товар);3778.0;30189463.791389998
-xyz;xyz:NATGAS;NATGAS;Природный газ;Товар;Без страны (товар);3.4709;7277653.448410001
-xyz;xyz:PALLADIUM;PALLADIUM;Палладий;Товар;Без страны (товар);980.09;93223.168619
-xyz;xyz:PLATINUM;PLATINUM;Платина;Товар;Без страны (товар);1391.5;456271.5587000001
-xyz;xyz:SILVER;SILVER;Серебро;Товар;Без страны (товар);46.292;51474849.21665001
-xyz;xyz:ARM;ARM;Arm Holdings;Акция;Великобритания;159.36;826941.3221999999
-xyz;xyz:BB;BB;BlackBerry;Акция;Канада;10.662;1033863.7806999999
-xyz;xyz:BABA;BABA;Alibaba;Акция;Китай;84.829;1453986.2104850002
-xyz;xyz:CXMT;CXMT;ChangXin Memory Technologies;Акция;Китай;5.8688;2244999.72439
-xyz;xyz:EWJ;EWJ;iShares MSCI Japan ETF;ETF;Не определена;89.727;6525.532194
-xyz;xyz:EWT;EWT;iShares MSCI Taiwan ETF;ETF;Не определена;85.853;28362.95469
-xyz;xyz:EWY;EWY;iShares MSCI South Korea ETF;ETF;Не определена;144.67;20035636.32902
-xyz;xyz:EWZ;EWZ;iShares MSCI Brazil ETF;ETF;Не определена;31.158;97697.4635
-xyz;xyz:KORU;KORU;Direxion Daily South Korea Bull 3X Shares;ETF;Не определена;7.0535;9705618.941189999
-xyz;xyz:KSTR;KSTR;KraneShares China Tech.&Semic. STAR 50 Index ETF;ETF;Не определена;19.099;47114.92894
-xyz;xyz:LYTE;LYTE;Roundhill Photonics & Optics ETF;ETF;Не определена;15.266;10606.30273
-xyz;xyz:MAGS;MAGS;Roundhill Magnificent Seven ETF;ETF;Не определена;65.008;61767.73051
-xyz;xyz:MUU;MUU;Direxion Daily MU Bull 2X Shares;ETF;Не определена;13.068;427988.7634000001
-xyz;xyz:NCLD;NCLD;Roundhill Neocloud ETF;ETF;Не определена;11.983;21781.16111
-xyz;xyz:SMH;SMH;VanEck Semiconductor ETF;ETF;Не определена;435.89;346846.63129
-xyz;xyz:SNXX;SNXX;Tradr 2X Long Sndk Daily ETF;ETF;Не определена;2.6312;1440701.8227200005
-xyz;xyz:SOXL;SOXL;Direxion Daily Semiconductor Bull 3X Shares;ETF;Не определена;37.151;46295087.128110014
-xyz;xyz:SOXS;SOXS;Direxion Daily Semiconductor Bear 3X Shares;ETF;Не определена;47.874;10765310.5923
-xyz;xyz:TLT;TLT;iShares 20+ Year Treasury Bond ETF;ETF;Не определена;80.503;29613.621
-xyz;xyz:TQQQ;TQQQ;ProShares UltraPro QQQ;ETF;Не определена;48.58;72140.3177
-xyz;xyz:URNM;URNM;Sprott Uranium Miners ETF;ETF;Не определена;37.409;15924.15409
-xyz;xyz:XBI;XBI;State Street SPDR S&P Biotech ETF;ETF;Не определена;163.74;7226.9349
-xyz;xyz:XLE;XLE;State Street Energy Select Sector SPDR ETF;ETF;Не определена;62.985;41284.74487
-xyz;xyz:ASML;ASML;ASML;Акция;Нидерланды;1315.3;548147.7689000001
-io;io:NBIS;NBIS;Nebius Group;Акция;Нидерланды;99.62;2009599.8595599998
-xyz;xyz:NBIS;NBIS;Nebius Group;Акция;Нидерланды;100.16;9485137.37321
-io;io:DRAM;DRAM;Roundhill Memory ETF;ETF;США;40.995;749658.3104100002
-xyz;xyz:DRAM;DRAM;Roundhill Memory ETF;ETF;США;41.01;21447764.224600002
-xyz;xyz:AAOI;AAOI;Applied Optoelectronics, Inc.;Акция;США;39.108;338129.1806099999
-io;io:AAPL;AAPL;Apple;Акция;США;345.2;401070.3022400002
-xyz;xyz:AAPL;AAPL;Apple;Акция;США;344.95;16187805.380910002
-xyz;xyz:AMAT;AMAT;Applied Materials, Inc.;Акция;США;318.19;549578.46511
-xyz;xyz:AMD;AMD;Advanced Micro Devices;Акция;США;447.92;9691567.49203
-xyz;xyz:AMZN;AMZN;Amazon;Акция;США;253.44;5685076.33583
-para;para:AVGO;AVGO;Broadcom;Акция;США;314.05;59324.1447
-xyz;xyz:AVGO;AVGO;Broadcom;Акция;США;313.96;3332148.6119000004
-xyz;xyz:BE;BE;Bloom Energy Corporation;Акция;США;210.94;1138620.2478999996
-xyz;xyz:BIRD;BIRD;Smartbird, Inc;Акция;США;1.1078;1036.20742
-xyz;xyz:BMNR;BMNR;Bitmine Immersion Technologies, Inc.;Акция;США;11.96;237907.81444
-xyz;xyz:BOT;BOT;Robostrategy, Inc.;Акция;США;19.388;54939.53204
-xyz;xyz:BX;BX;Blackstone Inc.;Акция;США;121.11;34014.7935
-xyz;xyz:CBRS;CBRS;Cerebras Systems;Акция;США;105.66;2937185.394399999
-xyz;xyz:COIN;COIN;Coinbase;Акция;США;89.52;5312296.819042
-xyz;xyz:COST;COST;Costco Wholesale Corporation;Акция;США;1105.6;53138.11595
-io;io:CRCL;CRCL;Circle Internet Group;Акция;США;43.885;452488.3490219999
-xyz;xyz:CRCL;CRCL;Circle Internet Group;Акция;США;43.866;12954171.922074
-xyz;xyz:CRWD;CRWD;CrowdStrike Holdings, Inc.;Акция;США;266.42;548667.0883000001
-xyz;xyz:CRWV;CRWV;CoreWeave, Inc.;Акция;США;47.428;2599612.13662
-xyz;xyz:CVX;CVX;Chevron Corporation;Акция;США;211.44;101.4336
-xyz;xyz:DELL;DELL;Dell Technologies Inc.;Акция;США;350.98;824317.7535999998
-xyz;xyz:DKNG;DKNG;DraftKings Inc.;Акция;США;17.63;14023.36182
-xyz;xyz:EBAY;EBAY;eBay Inc.;Акция;США;107.31;34522.5923
-xyz;xyz:GEV;GEV;GE Vernova Inc.;Акция;США;772.96;11832.30388
-xyz;xyz:GLW;GLW;Corning Incorporated;Акция;США;111.3;20211.794
-xyz;xyz:GME;GME;GameStop Corp.;Акция;США;24.964;204545.61004
-io;io:GOOGL;GOOGL;Alphabet;Акция;США;284.43;89375.58878
-xyz;xyz:GOOGL;GOOGL;Alphabet;Акция;США;284.54;35008939.641229995
-xyz;xyz:HIMS;HIMS;Hims & Hers Health, Inc.;Акция;США;14.753;178183.1312999999
-xyz;xyz:HOOD;HOOD;Robinhood;Акция;США;68.165;2570329.2310480005
-xyz;xyz:IBM;IBM;International Business Machines Corporation;Акция;США;270.33;845518.8492
-xyz;xyz:ICE;ICE;Intercontinental Exchange, Inc.;Акция;США;177.0;421.9346
-io;io:INTC;INTC;Intel;Акция;США;57.739;74159.35407
-xyz;xyz:INTC;INTC;Intel;Акция;США;57.718;8965066.45097
-xyz;xyz:LITE;LITE;Lumentum Holdings;Акция;США;569.24;1404832.28583
-xyz;xyz:LLY;LLY;Eli Lilly and Company;Акция;США;1428.0;185745.5270900001
-xyz;xyz:LRCX;LRCX;Lam Research Corporation;Акция;США;194.13;56280.1237
-io;io:META;META;Meta Platforms;Акция;США;621.52;31763.69349
-xyz;xyz:META;META;Meta Platforms;Акция;США;621.95;4878249.35022
-xyz;xyz:MRNA;MRNA;Moderna, Inc.;Акция;США;254.28;1090417.952
-xyz;xyz:MRVL;MRVL;Marvell Technology;Акция;США;149.16;3442444.7236999995
-xyz;xyz:MSFT;MSFT;Microsoft;Акция;США;448.85;4949179.53654
-xyz;xyz:MSTR;MSTR;Strategy;Акция;США;62.889;14500385.724593999
-io;io:MU;MU;Micron Technology;Акция;США;716.12;67237.71312
-xyz;xyz:MU;MU;Micron Technology;Акция;США;716.26;41981809.43576
-xyz;xyz:NET;NET;Cloudflare, Inc.;Акция;США;379.02;1371182.6894999999
-xyz;xyz:NFLX;NFLX;Netflix;Акция;США;57.979;517926.631054
-xyz;xyz:NOW;NOW;ServiceNow, Inc.;Акция;США;84.079;94051.61004
-io;io:NVDA;NVDA;NVIDIA;Акция;США;137.37;11393209.481560001
-xyz;xyz:NVDA;NVDA;NVIDIA;Акция;США;137.43;155024170.53545997
-xyz;xyz:ORCL;ORCL;Oracle;Акция;США;97.122;2172742.178112
-xyz;xyz:PANW;PANW;Palo Alto Networks, Inc.;Акция;США;466.54;531775.9626999998
-xyz;xyz:PLTR;PLTR;Palantir Technologies;Акция;США;176.17;1730063.6347500002
-xyz;xyz:QCOM;QCOM;QUALCOMM Incorporated;Акция;США;160.7;599893.8826000001
-xyz;xyz:QNT;QNT;Quantinuum Inc.;Акция;США;53.402;525186.72621
-xyz;xyz:RBLX;RBLX;Roblox Corporation;Акция;США;59.597;71336.0793
-xyz;xyz:RDDT;RDDT;Reddit, Inc.;Акция;США;96.535;59436.51578
-xyz;xyz:RIVN;RIVN;Rivian Automotive, Inc.;Акция;США;12.204;22758.58423
-xyz;xyz:RKLB;RKLB;Rocket Lab Corporation;Акция;США;55.42;350397.1888299999
-xyz;xyz:SHAZ;SHAZ;SharonAI Holdings Inc.;Акция;США;22.834;246534.96096
-xyz;xyz:SMCI;SMCI;Super Micro Computer, Inc.;Акция;США;24.17;50840.226
-io;io:SNDK;SNDK;Sandisk;Акция;США;101.14;2781587.8400939996
-xyz;xyz:SNDK;SNDK;Sandisk;Акция;США;101.14;35754867.87822999
-xyz;xyz:SNOW;SNOW;Snowflake Inc.;Акция;США;291.24;58636.0618
-xyz;xyz:SPCX;SPCX;Space Exploration Technologies (SpaceX);Акция;США;131.66;20229039.770800002
-xyz;xyz:STRC;STRC;Strategy Inc;Акция;США;87.748;2153287.4122999995
-xyz;xyz:TSLA;TSLA;Tesla;Акция;США;410.47;10734172.214170001
-xyz;xyz:TTWO;TTWO;Take-Two Interactive Software, Inc.;Акция;США;231.08;34133.4948
-xyz;xyz:TWST;TWST;Twist Bioscience Corporation;Акция;США;108.4;59131.9765
-xyz;xyz:USAR;USAR;USA Rare Earth, Inc.;Акция;США;7.4386;343676.8293409999
-xyz;xyz:WDC;WDC;Western Digital Corporation;Акция;США;311.69;1046382.6910700001
-xyz;xyz:WULF;WULF;TeraWulf Inc.;Акция;США;11.119;5229.8863
-xyz;xyz:ZM;ZM;Zoom Communications, Inc.;Акция;США;89.284;28524.327025
-xyz;xyz:TSM;TSM;TSMC;Акция;Тайвань;351.0;2690367.1892299997
-xyz;xyz:UMC;UMC;United Microelectronics Corporation;Акция;Тайвань;12.943;19302.7987
-xyz;xyz:NOK;NOK;Nokia Oyj;Акция;Финляндия;7.8348;38638.394866
-io;io:SKHX;SKHX;SK hynix;Акция;Южная Корея;933.93;1543141.5868200003
-xyz;xyz:SKHX;SKHX;SK hynix;Акция;Южная Корея;934.49;107176900.12510999
-xyz;xyz:SKHY;SKHY;SK hynix ADR;Акция;Южная Корея;128.9;25030820.891200006
-xyz;xyz:SMSN;SMSN;Samsung Electronics;Акция;Южная Корея;141.46;18284901.398470003
+xyz;xyz:KIOXIA;KIOXIA;KIOXIA;Акция;Japan;64.344;10036252.710112
+xyz;xyz:SOFTBANK;SOFTBANK;SOFTBANK;Акция;Japan;19.379;330527.746127
+xyz;xyz:HYUNDAI;HYUNDAI;HYUNDAI;Акция;South Korea;205.47;902115.2314100001
+xyz;xyz:GIGADEV;GIGADEV;GIGADEV;Акция;US;34.176;770829.71805
+xyz;xyz:HO;HO;HO;Акция;US;3.4906;7433.6928
+xyz;xyz:PURRDAT;PURRDAT;PURRDAT;Акция;US;7.4341;1084941.7556999996
+xyz;xyz:IREN;IREN;IREN Limited;Акция;Австралия;14.4;1184855.8877
+xyz;xyz:BRENTOIL;BRENTOIL;Нефть Brent;Товар;Без страны (товар);92.392;27886157.077490002
+xyz;xyz:CL;CL;Нефть WTI;Товар;Без страны (товар);83.872;23709381.81448099
+xyz;xyz:COPPER;COPPER;Медь;Товар;Без страны (товар);5.6251;1933708.505576
+xyz;xyz:GOLD;GOLD;Золото;Товар;Без страны (товар);3766.9;33560333.94154
+xyz;xyz:NATGAS;NATGAS;Природный газ;Товар;Без страны (товар);3.4832;7455706.294720001
+xyz;xyz:PALLADIUM;PALLADIUM;Палладий;Товар;Без страны (товар);974.63;136176.820122
+xyz;xyz:PLATINUM;PLATINUM;Платина;Товар;Без страны (товар);1387.0;532561.57857
+xyz;xyz:SILVER;SILVER;Серебро;Товар;Без страны (товар);46.159;56539828.39721001
+xyz;xyz:ARM;ARM;Arm Holdings;Акция;Великобритания;160.85;959898.2940999999
+xyz;xyz:BB;BB;BlackBerry;Акция;Канада;10.715;1101880.3456000001
+xyz;xyz:BABA;BABA;Alibaba;Акция;Китай;85.862;1531179.0033600002
+xyz;xyz:CXMT;CXMT;ChangXin Memory Technologies;Акция;Китай;5.9401;6100549.98363
+xyz;xyz:EWJ;EWJ;iShares MSCI Japan ETF;ETF;Не определена;89.953;7889.052246
+xyz;xyz:EWT;EWT;iShares MSCI Taiwan ETF;ETF;Не определена;86.635;29023.58421
+xyz;xyz:EWY;EWY;iShares MSCI South Korea ETF;ETF;Не определена;146.69;22869998.4384
+xyz;xyz:EWZ;EWZ;iShares MSCI Brazil ETF;ETF;Не определена;31.208;127209.90504
+xyz;xyz:KORU;KORU;Direxion Daily South Korea Bull 3X Shares;ETF;Не определена;7.3287;11835562.715259999
+xyz;xyz:KSTR;KSTR;KraneShares China Tech.&Semic. STAR 50 Index ETF;ETF;Не определена;19.435;96898.35272
+xyz;xyz:LYTE;LYTE;Roundhill Photonics & Optics ETF;ETF;Не определена;15.409;10809.67913
+xyz;xyz:MAGS;MAGS;Roundhill Magnificent Seven ETF;ETF;Не определена;65.191;62011.91819
+xyz;xyz:MUU;MUU;Direxion Daily MU Bull 2X Shares;ETF;Не определена;13.241;483807.3729
+xyz;xyz:NCLD;NCLD;Roundhill Neocloud ETF;ETF;Не определена;12.06;20642.58572
+xyz;xyz:SMH;SMH;VanEck Semiconductor ETF;ETF;Не определена;438.18;346006.2968700001
+xyz;xyz:SNXX;SNXX;Tradr 2X Long Sndk Daily ETF;ETF;Не определена;2.6928;1562687.1672500006
+xyz;xyz:SOXL;SOXL;Direxion Daily Semiconductor Bull 3X Shares;ETF;Не определена;37.934;49983398.531220004
+xyz;xyz:SOXS;SOXS;Direxion Daily Semiconductor Bear 3X Shares;ETF;Не определена;46.908;10997768.321099997
+xyz;xyz:TLT;TLT;iShares 20+ Year Treasury Bond ETF;ETF;Не определена;80.307;37245.2091
+xyz;xyz:TQQQ;TQQQ;ProShares UltraPro QQQ;ETF;Не определена;49.19;73671.4543
+xyz;xyz:URNM;URNM;Sprott Uranium Miners ETF;ETF;Не определена;37.585;16632.3155
+xyz;xyz:XBI;XBI;State Street SPDR S&P Biotech ETF;ETF;Не определена;163.86;7226.9349
+xyz;xyz:XLE;XLE;State Street Energy Select Sector SPDR ETF;ETF;Не определена;62.995;47896.69832
+xyz;xyz:ASML;ASML;ASML;Акция;Нидерланды;1322.2;546308.7043000001
+io;io:NBIS;NBIS;Nebius Group;Акция;Нидерланды;101.03;2019091.3651599998
+xyz;xyz:NBIS;NBIS;Nebius Group;Акция;Нидерланды;101.19;9735083.47783
+io;io:DRAM;DRAM;Roundhill Memory ETF;ETF;США;41.398;777929.2352600001
+xyz;xyz:DRAM;DRAM;Roundhill Memory ETF;ETF;США;41.406;23066236.8018
+xyz;xyz:AAOI;AAOI;Applied Optoelectronics, Inc.;Акция;США;39.388;351436.1153599999
+io;io:AAPL;AAPL;Apple;Акция;США;345.67;392696.7806500001
+xyz;xyz:AAPL;AAPL;Apple;Акция;США;345.56;16736160.186420001
+xyz;xyz:AMAT;AMAT;Applied Materials, Inc.;Акция;США;320.12;553062.1722799999
+xyz;xyz:AMD;AMD;Advanced Micro Devices;Акция;США;451.25;10251944.772090001
+xyz;xyz:AMZN;AMZN;Amazon;Акция;США;254.11;5925850.650800001
+para;para:AVGO;AVGO;Broadcom;Акция;США;315.96;67377.9717
+xyz;xyz:AVGO;AVGO;Broadcom;Акция;США;316.14;3385944.7210999997
+xyz;xyz:BE;BE;Bloom Energy Corporation;Акция;США;213.17;1216032.6826999998
+xyz;xyz:BIRD;BIRD;Smartbird, Inc;Акция;США;1.1078;935.87222
+xyz;xyz:BMNR;BMNR;Bitmine Immersion Technologies, Inc.;Акция;США;12.13;259788.4726800001
+xyz;xyz:BOT;BOT;Robostrategy, Inc.;Акция;США;19.49;55526.51484
+xyz;xyz:BX;BX;Blackstone Inc.;Акция;США;121.3;34998.5989
+xyz;xyz:CBRS;CBRS;Cerebras Systems;Акция;США;106.77;3247414.8063999997
+xyz;xyz:COIN;COIN;Coinbase;Акция;США;90.158;5339813.396052
+xyz;xyz:COST;COST;Costco Wholesale Corporation;Акция;США;1103.9;82822.71026
+io;io:CRCL;CRCL;Circle Internet Group;Акция;США;44.043;474232.0121629998
+xyz;xyz:CRCL;CRCL;Circle Internet Group;Акция;США;44.176;13162370.395255
+xyz;xyz:CRWD;CRWD;CrowdStrike Holdings, Inc.;Акция;США;268.04;567328.7756
+xyz;xyz:CRWV;CRWV;CoreWeave, Inc.;Акция;США;47.507;2900855.19017
+xyz;xyz:CVX;CVX;Chevron Corporation;Акция;США;211.32;0.0
+xyz;xyz:DELL;DELL;Dell Technologies Inc.;Акция;США;350.55;892705.0445999999
+xyz;xyz:DKNG;DKNG;DraftKings Inc.;Акция;США;17.632;13999.47481
+xyz;xyz:EBAY;EBAY;eBay Inc.;Акция;США;107.4;34343.4167
+xyz;xyz:GEV;GEV;GE Vernova Inc.;Акция;США;779.68;11912.68924
+xyz;xyz:GLW;GLW;Corning Incorporated;Акция;США;112.3;21055.0461
+xyz;xyz:GME;GME;GameStop Corp.;Акция;США;25.04;214214.98279
+io;io:GOOGL;GOOGL;Alphabet;Акция;США;285.35;89013.79505
+xyz;xyz:GOOGL;GOOGL;Alphabet;Акция;США;285.75;35941557.49994
+xyz;xyz:HIMS;HIMS;Hims & Hers Health, Inc.;Акция;США;14.793;182867.49026
+xyz;xyz:HOOD;HOOD;Robinhood;Акция;США;68.475;2602006.290621001
+xyz;xyz:IBM;IBM;International Business Machines Corporation;Акция;США;271.28;853114.2772000002
+xyz;xyz:ICE;ICE;Intercontinental Exchange, Inc.;Акция;США;177.0;384.7478
+io;io:INTC;INTC;Intel;Акция;США;58.232;86843.94152
+xyz;xyz:INTC;INTC;Intel;Акция;США;58.253;9307263.62013
+xyz;xyz:LITE;LITE;Lumentum Holdings;Акция;США;576.26;1415783.67256
+xyz;xyz:LLY;LLY;Eli Lilly and Company;Акция;США;1432.3;192509.8836900001
+xyz;xyz:LRCX;LRCX;Lam Research Corporation;Акция;США;195.74;56900.7283
+io;io:META;META;Meta Platforms;Акция;США;624.21;33022.97765
+xyz;xyz:META;META;Meta Platforms;Акция;США;624.99;5069436.907780002
+xyz;xyz:MRNA;MRNA;Moderna, Inc.;Акция;США;254.67;1169582.0235
+xyz;xyz:MRVL;MRVL;Marvell Technology;Акция;США;150.51;3536974.5954
+xyz;xyz:MSFT;MSFT;Microsoft;Акция;США;449.47;5066050.14061
+xyz;xyz:MSTR;MSTR;Strategy;Акция;США;63.645;15465641.233019
+io;io:MU;MU;Micron Technology;Акция;США;718.55;69169.58777
+xyz;xyz:MU;MU;Micron Technology;Акция;США;718.85;48898202.400620006
+xyz;xyz:NET;NET;Cloudflare, Inc.;Акция;США;381.35;1408861.0959999997
+xyz;xyz:NFLX;NFLX;Netflix;Акция;США;58.104;697050.0570639999
+xyz;xyz:NOW;NOW;ServiceNow, Inc.;Акция;США;84.326;196328.78866
+io;io:NVDA;NVDA;NVIDIA;Акция;США;137.88;11651075.72977
+xyz;xyz:NVDA;NVDA;NVIDIA;Акция;США;138.11;160766632.31894
+xyz;xyz:ORCL;ORCL;Oracle;Акция;США;97.499;2228261.3582059992
+xyz;xyz:PANW;PANW;Palo Alto Networks, Inc.;Акция;США;473.06;565195.2791999999
+xyz;xyz:PLTR;PLTR;Palantir Technologies;Акция;США;177.0;1736077.46343
+xyz;xyz:QCOM;QCOM;QUALCOMM Incorporated;Акция;США;161.82;599566.8768000001
+xyz;xyz:QNT;QNT;Quantinuum Inc.;Акция;США;53.256;558680.90126
+xyz;xyz:RBLX;RBLX;Roblox Corporation;Акция;США;60.252;72280.3152
+xyz;xyz:RDDT;RDDT;Reddit, Inc.;Акция;США;96.901;59869.45003
+xyz;xyz:RIVN;RIVN;Rivian Automotive, Inc.;Акция;США;12.272;28378.10439
+xyz;xyz:RKLB;RKLB;Rocket Lab Corporation;Акция;США;55.709;407926.7731199999
+xyz;xyz:SHAZ;SHAZ;SharonAI Holdings Inc.;Акция;США;23.228;305378.0120800001
+xyz;xyz:SMCI;SMCI;Super Micro Computer, Inc.;Акция;США;24.205;52017.6173
+io;io:SNDK;SNDK;Sandisk;Акция;США;102.17;2819734.048567001
+xyz;xyz:SNDK;SNDK;Sandisk;Акция;США;102.2;37917480.99438
+xyz;xyz:SNOW;SNOW;Snowflake Inc.;Акция;США;291.8;58549.8904
+xyz;xyz:SPCX;SPCX;Space Exploration Technologies (SpaceX);Акция;США;132.1;21015949.7178
+xyz;xyz:STRC;STRC;Strategy Inc;Акция;США;88.402;2271433.2029999993
+xyz;xyz:TSLA;TSLA;Tesla;Акция;США;411.74;11155073.273160003
+xyz;xyz:TTWO;TTWO;Take-Two Interactive Software, Inc.;Акция;США;231.15;35858.697
+xyz;xyz:TWST;TWST;Twist Bioscience Corporation;Акция;США;109.43;60405.029
+xyz;xyz:USAR;USAR;USA Rare Earth, Inc.;Акция;США;7.5052;347243.8654269999
+xyz;xyz:WDC;WDC;Western Digital Corporation;Акция;США;314.0;1166972.9952699998
+xyz;xyz:WULF;WULF;TeraWulf Inc.;Акция;США;10.951;10411.8947
+xyz;xyz:ZM;ZM;Zoom Communications, Inc.;Акция;США;89.417;32859.960735
+xyz;xyz:TSM;TSM;TSMC;Акция;Тайвань;353.24;2777247.0361999995
+xyz;xyz:UMC;UMC;United Microelectronics Corporation;Акция;Тайвань;13.26;37272.9907
+xyz;xyz:NOK;NOK;Nokia Oyj;Акция;Финляндия;7.8977;40582.830949
+io;io:SKHX;SKHX;SK hynix;Акция;Южная Корея;946.61;1645541.6313300005
+xyz;xyz:SKHX;SKHX;SK hynix;Акция;Южная Корея;947.39;124177632.22995
+xyz;xyz:SKHY;SKHY;SK hynix ADR;Акция;Южная Корея;129.92;27821869.6184
+xyz;xyz:SMSN;SMSN;Samsung Electronics;Акция;Южная Корея;143.71;19501810.177580006
